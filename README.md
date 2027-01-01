@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://ahanaportfolio1.netlify.app"><img src="assets/banner.svg" alt="Hey, I'm Ahana Amlan Sahoo, an IT student at MIT Bengaluru. I build AI you can double-check." width="100%"></a>
+  <a href="https://portfolio-phi-bice-b96gvqy0i2.vercel.app"><img src="assets/banner.svg" alt="Hey, I'm Ahana Amlan Sahoo, an IT student at MIT Bengaluru. I build AI you can double-check." width="100%"></a>
 </p>
 
 I'm a third-year Information Technology student at Manipal Institute of Technology, Bengaluru. Most of what I build sits where AI meets security or operations, where a wrong answer costs someone something. So my projects run on your own device when they can, show the evidence behind a result, and leave the final call to a person.
@@ -12,7 +12,7 @@ I'm a third-year Information Technology student at Manipal Institute of Technolo
 </p>
 
 <p>
-  <a href="https://ahanaportfolio1.netlify.app"><img src="assets/btn-portfolio.svg" alt="See my portfolio" height="44"></a>
+  <a href="https://portfolio-phi-bice-b96gvqy0i2.vercel.app"><img src="assets/btn-portfolio.svg" alt="See my portfolio" height="44"></a>
   <a href="mailto:ahana.amlan@gmail.com"><img src="assets/btn-email.svg" alt="Email me" height="44"></a>
   <a href="https://www.linkedin.com/in/ahana-amlan-sahoo-09b675340/"><img src="assets/btn-linkedin.svg" alt="LinkedIn" height="44"></a>
 </p>
